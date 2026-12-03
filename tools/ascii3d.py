@@ -50,7 +50,7 @@ def sd_limb(px, py, pz, seg):
 class Cat:
     """pose='walk' (phase 0..1 through one stride) or pose='loaf' (sleeping, phase = breath)."""
 
-    def __init__(self, pose="walk", phase=0.0, head_turn=48):
+    def __init__(self, pose="walk", phase=0.0, head_turn=48, stride=0.11):
         self.pose = pose
         a = 2 * math.pi * phase
         if pose == "walk":
@@ -63,7 +63,7 @@ class Cat:
             for lx, lz, off in ((0.33, 0.17, 0.0), (0.33, -0.17, math.pi), (-0.36, 0.17, math.pi), (-0.36, -0.17, 0.0)):
                 s = math.sin(a + off)
                 lift = 0.08 * max(0.0, math.cos(a + off))
-                self.limbs.append((lx, 0.46 + bob, lz, lx + 0.11 * s, 0.08 + lift, lz, 0.12, 0.095))
+                self.limbs.append((lx, 0.46 + bob, lz, lx + stride * s, 0.08 + lift, lz, 0.12, 0.095))
             sway = 0.10 * math.sin(a)
             self.tail = [(-0.50, 0.64 + bob, 0.0, -0.84, 0.70 + bob, sway * 0.4, 0.085, 0.078),
                          (-0.84, 0.70 + bob, sway * 0.4, -1.06, 0.86 + bob, sway * 0.8, 0.078, 0.072),

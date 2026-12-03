@@ -12,6 +12,7 @@ from xml.sax.saxutils import escape
 
 sys.path.insert(0, str(Path(__file__).parent))
 from ascii3d import Cat, Fish, render, to_text  # noqa: E402
+from meadow import meadow_svg  # noqa: E402
 
 MONO = "ui-monospace, 'SF Mono', Menlo, Consolas, 'Liberation Mono', monospace"
 
@@ -50,11 +51,11 @@ def frame_css(n, period, prefix="f"):
     return "\n".join(css)
 
 
-def cat_frames(pose, n, cols, rows, world_w, center, theme):
+def cat_frames(pose, n, cols, rows, world_w, center, theme, head_turn=48, stride=0.11, phase0=0.0):
     """Render n frames and crop all of them to the same band of non-empty rows."""
     frames = []
     for i in range(n):
-        g = render(Cat(pose, i / n), cols, rows, world_w, center)
+        g = render(Cat(pose, (i / n + phase0) % 1.0, head_turn=head_turn, stride=stride), cols, rows, world_w, center)
         frames.append(to_text(g, theme))
     used = [j for j in range(rows) if any((f[0][j] + f[1][j]).strip() for f in frames)]
     top, bottom = used[0], used[-1] + 1
@@ -269,17 +270,10 @@ def main():
     which = sys.argv[2:] or ["walk"]
     out.mkdir(parents=True, exist_ok=True)
     if "walk" in which:
-        for theme, t in THEMES.items():
-            frames, feet = cat_frames("walk", 12, 92, 44, 3.2, (0.0, 0.70, 0.0), theme)
-            (out / f"walk-{theme}.svg").write_text(walk_svg(t, theme, frames, feet), encoding="utf-8")
-            # a still of frame 0 for checking the drawing
-            still = "\n".join(frames[0][0])
-            (out.parent / f"_still-{theme}.txt").write_text(still, encoding="utf-8")
-            body, shadow = frames[0]
-            (out.parent / f"_still-{theme}.svg").write_text(
-                f'<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 {len(body[0]) * 3.6:.0f} {len(body) * 6 + 4}">'
-                f'<style>text {{ font-family: {MONO}; }}</style>'
-                + text_block(shadow, 0, 0, 6, t["shadow"]) + text_block(body, 0, 0, 6, t["cat"]) + "</svg>", encoding="utf-8")
+        for theme in THEMES:
+            ginger = cat_frames("walk", 12, 92, 44, 3.2, (0.0, 0.70, 0.0), theme)
+            grey = cat_frames("walk", 12, 92, 44, 3.2, (0.0, 0.70, 0.0), theme, head_turn=34, stride=0.122, phase0=0.37)
+            (out / f"walk-{theme}.svg").write_text(meadow_svg(theme, ginger, grey), encoding="utf-8")
             print("wrote walk", theme)
     if "tank" in which:
         for theme in THEMES:

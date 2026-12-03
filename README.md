@@ -1,7 +1,7 @@
 <picture>
   <source media="(prefers-color-scheme: dark)" srcset="./assets/walk-dark.svg">
   <source media="(prefers-color-scheme: light)" srcset="./assets/walk-light.svg">
-  <img alt="A 3D ASCII cat walking back and forth across a little garden" src="./assets/walk-light.svg" width="100%">
+  <img alt="Two 3D ASCII cats, a ginger one and a grey one, walking together through a meadow of grass and flowers" src="./assets/walk-light.svg" width="100%">
 </picture>
 
 <h3 align="center">hi, i'm ahraz</h3>
