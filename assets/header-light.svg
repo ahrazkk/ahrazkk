@@ -1,0 +1,81 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1200 452" width="1200" height="452" role="img" aria-labelledby="title desc">
+<title id="title">Ahraz Kibria, software and AI engineer in Toronto</title>
+<desc id="desc">MiniServe: 566 tokens per second, 20 times a Hugging Face baseline. Aegis: 0.90 F1. TriageBench: an agent that triages failing CI jobs. 4Sight v2: smart glasses for blind and low-vision users, in build.</desc>
+<style>
+  .mono { font-family: 'Geist Mono', 'JetBrains Mono', 'SFMono-Regular', Consolas, Menlo, monospace; }
+  .disp { font-family: Michroma, Eurostile, 'Arial Black', 'Helvetica Neue', Arial, sans-serif; font-weight: 900; }
+  .body { font-family: Geist, 'Helvetica Neue', Arial, sans-serif; }
+  .name { font-size: 82px; }
+  .val  { font-size: 27px; }
+  .lbl  { font-size: 11px; letter-spacing: 1.6px; }
+  .sub  { font-size: 12.5px; }
+  .tag  { font-size: 12px; letter-spacing: 2px; }
+  .blink { animation: blink 1.6s steps(1, end) infinite; }
+  @keyframes blink { 50% { opacity: .15; } }
+  .sheen { animation: sheen 8s cubic-bezier(.55, 0, .25, 1) 1s infinite; transform: translateX(-260px); }
+  @keyframes sheen { 0% { transform: translateX(-260px); } 40% { transform: translateX(1000px); } 100% { transform: translateX(1000px); } }
+  .pulse { transform-box: fill-box; transform-origin: center; animation: pulse 2.4s ease-out infinite; }
+  @keyframes pulse { 0% { opacity: .55; transform: scale(1); } 100% { opacity: 0; transform: scale(3.2); } }
+  @media (prefers-reduced-motion: reduce) { .blink, .pulse { animation: none; } .sheen { animation: none; opacity: 0; } }
+</style>
+<defs>
+  <pattern id="grid" width="48" height="48" patternUnits="userSpaceOnUse" x="16" y="16">
+    <path d="M48 0H0V48" fill="none" stroke="#0F1012" stroke-opacity=".06" stroke-width="1"/>
+  </pattern>
+  <linearGradient id="metal" x1="0" y1="0" x2="0" y2="1"><stop offset="0" stop-color="#2E2F33"/><stop offset=".48" stop-color="#0F1012"/><stop offset=".5" stop-color="#3A3B40"/><stop offset="1" stop-color="#0F1012"/></linearGradient>
+  <linearGradient id="sheenGrad" x1="0" y1="0" x2="1" y2="0">
+    <stop offset="0" stop-color="#FFFFFF" stop-opacity="0"/>
+    <stop offset=".5" stop-color="#FFFFFF" stop-opacity=".55"/>
+    <stop offset="1" stop-color="#FFFFFF" stop-opacity="0"/>
+  </linearGradient>
+  <clipPath id="nameClip"><text x="54" y="176" textLength="840" lengthAdjust="spacing" class="disp name">AHRAZ KIBRIA</text></clipPath>
+</defs>
+
+<rect width="1200" height="452" rx="6" fill="#E8E8E3"/>
+<rect x="16" y="16" width="1168" height="420" fill="url(#grid)"/>
+<rect x="16" y="16" width="1168" height="420" fill="none" stroke="#B9BAB2"/>
+<g stroke="#B9BAB2" stroke-width="1"><line x1="40" y1="16" x2="40" y2="20"/><line x1="40" y1="436" x2="40" y2="432"/><line x1="64" y1="16" x2="64" y2="20"/><line x1="64" y1="436" x2="64" y2="432"/><line x1="88" y1="16" x2="88" y2="20"/><line x1="88" y1="436" x2="88" y2="432"/><line x1="112" y1="16" x2="112" y2="24"/><line x1="112" y1="436" x2="112" y2="428"/><line x1="136" y1="16" x2="136" y2="20"/><line x1="136" y1="436" x2="136" y2="432"/><line x1="160" y1="16" x2="160" y2="20"/><line x1="160" y1="436" x2="160" y2="432"/><line x1="184" y1="16" x2="184" y2="20"/><line x1="184" y1="436" x2="184" y2="432"/><line x1="208" y1="16" x2="208" y2="24"/><line x1="208" y1="436" x2="208" y2="428"/><line x1="232" y1="16" x2="232" y2="20"/><line x1="232" y1="436" x2="232" y2="432"/><line x1="256" y1="16" x2="256" y2="20"/><line x1="256" y1="436" x2="256" y2="432"/><line x1="280" y1="16" x2="280" y2="20"/><line x1="280" y1="436" x2="280" y2="432"/><line x1="304" y1="16" x2="304" y2="24"/><line x1="304" y1="436" x2="304" y2="428"/><line x1="328" y1="16" x2="328" y2="20"/><line x1="328" y1="436" x2="328" y2="432"/><line x1="352" y1="16" x2="352" y2="20"/><line x1="352" y1="436" x2="352" y2="432"/><line x1="376" y1="16" x2="376" y2="20"/><line x1="376" y1="436" x2="376" y2="432"/><line x1="400" y1="16" x2="400" y2="24"/><line x1="400" y1="436" x2="400" y2="428"/><line x1="424" y1="16" x2="424" y2="20"/><line x1="424" y1="436" x2="424" y2="432"/><line x1="448" y1="16" x2="448" y2="20"/><line x1="448" y1="436" x2="448" y2="432"/><line x1="472" y1="16" x2="472" y2="20"/><line x1="472" y1="436" x2="472" y2="432"/><line x1="496" y1="16" x2="496" y2="24"/><line x1="496" y1="436" x2="496" y2="428"/><line x1="520" y1="16" x2="520" y2="20"/><line x1="520" y1="436" x2="520" y2="432"/><line x1="544" y1="16" x2="544" y2="20"/><line x1="544" y1="436" x2="544" y2="432"/><line x1="568" y1="16" x2="568" y2="20"/><line x1="568" y1="436" x2="568" y2="432"/><line x1="592" y1="16" x2="592" y2="24"/><line x1="592" y1="436" x2="592" y2="428"/><line x1="616" y1="16" x2="616" y2="20"/><line x1="616" y1="436" x2="616" y2="432"/><line x1="640" y1="16" x2="640" y2="20"/><line x1="640" y1="436" x2="640" y2="432"/><line x1="664" y1="16" x2="664" y2="20"/><line x1="664" y1="436" x2="664" y2="432"/><line x1="688" y1="16" x2="688" y2="24"/><line x1="688" y1="436" x2="688" y2="428"/><line x1="712" y1="16" x2="712" y2="20"/><line x1="712" y1="436" x2="712" y2="432"/><line x1="736" y1="16" x2="736" y2="20"/><line x1="736" y1="436" x2="736" y2="432"/><line x1="760" y1="16" x2="760" y2="20"/><line x1="760" y1="436" x2="760" y2="432"/><line x1="784" y1="16" x2="784" y2="24"/><line x1="784" y1="436" x2="784" y2="428"/><line x1="808" y1="16" x2="808" y2="20"/><line x1="808" y1="436" x2="808" y2="432"/><line x1="832" y1="16" x2="832" y2="20"/><line x1="832" y1="436" x2="832" y2="432"/><line x1="856" y1="16" x2="856" y2="20"/><line x1="856" y1="436" x2="856" y2="432"/><line x1="880" y1="16" x2="880" y2="24"/><line x1="880" y1="436" x2="880" y2="428"/><line x1="904" y1="16" x2="904" y2="20"/><line x1="904" y1="436" x2="904" y2="432"/><line x1="928" y1="16" x2="928" y2="20"/><line x1="928" y1="436" x2="928" y2="432"/><line x1="952" y1="16" x2="952" y2="20"/><line x1="952" y1="436" x2="952" y2="432"/><line x1="976" y1="16" x2="976" y2="24"/><line x1="976" y1="436" x2="976" y2="428"/><line x1="1000" y1="16" x2="1000" y2="20"/><line x1="1000" y1="436" x2="1000" y2="432"/><line x1="1024" y1="16" x2="1024" y2="20"/><line x1="1024" y1="436" x2="1024" y2="432"/><line x1="1048" y1="16" x2="1048" y2="20"/><line x1="1048" y1="436" x2="1048" y2="432"/><line x1="1072" y1="16" x2="1072" y2="24"/><line x1="1072" y1="436" x2="1072" y2="428"/><line x1="1096" y1="16" x2="1096" y2="20"/><line x1="1096" y1="436" x2="1096" y2="432"/><line x1="1120" y1="16" x2="1120" y2="20"/><line x1="1120" y1="436" x2="1120" y2="432"/><line x1="1144" y1="16" x2="1144" y2="20"/><line x1="1144" y1="436" x2="1144" y2="432"/><line x1="1168" y1="16" x2="1168" y2="24"/><line x1="1168" y1="436" x2="1168" y2="428"/></g>
+<g stroke="#0F1012" stroke-width="1.2"><line x1="9" y1="16" x2="23" y2="16"/><line x1="16" y1="9" x2="16" y2="23"/><line x1="1177" y1="16" x2="1191" y2="16"/><line x1="1184" y1="9" x2="1184" y2="23"/><line x1="9" y1="436" x2="23" y2="436"/><line x1="16" y1="429" x2="16" y2="443"/><line x1="1177" y1="436" x2="1191" y2="436"/><line x1="1184" y1="429" x2="1184" y2="443"/></g>
+
+<!-- top band -->
+<line x1="16" y1="60" x2="1184" y2="60" stroke="#B9BAB2"/>
+<circle cx="44" cy="39" r="4.5" fill="#D7362A" class="blink"/>
+<text x="58" y="43" class="mono tag" fill="#0F1012">AK-OS · GROUND STATION</text>
+<text x="290" y="43" class="mono tag" fill="#8A8B84">/ GITHUB.COM/AHRAZKK</text>
+<text x="1158" y="43" text-anchor="end" class="mono tag" fill="#55564F">TORONTO, ON · 43.65°N 79.38°W</text>
+
+<!-- name, filled with brushed metal and swept by a specular highlight -->
+<text x="54" y="176" textLength="840" lengthAdjust="spacing" class="disp name" fill="url(#metal)">AHRAZ KIBRIA</text>
+<g clip-path="url(#nameClip)">
+  <rect class="sheen" x="0" y="96" width="150" height="100" fill="url(#sheenGrad)" transform="skewX(-18)"/>
+</g>
+
+<!-- dimension line under the name -->
+<g stroke="#8A8B84" stroke-width="1" fill="#8A8B84">
+  <line x1="56" y1="196" x2="56" y2="212"/><line x1="894" y1="196" x2="894" y2="212"/>
+  <line x1="62" y1="204" x2="888" y2="204"/>
+  <path d="M56 204l8-3.5v7z M894 204l-8-3.5v7z" stroke="none"/>
+</g>
+<rect x="388" y="196" width="162" height="16" fill="#E8E8E3"/>
+<text x="469" y="208" text-anchor="middle" class="mono lbl" fill="#D7362A">SOFTWARE + AI ENGINEER</text>
+
+<text x="56" y="240" class="body" font-size="17" fill="#55564F">I build the layer underneath: inference servers, agents with real evals, and real-time systems.</text>
+
+<!-- fig. callout on the right of the name -->
+<g class="mono" font-size="11" fill="#8A8B84">
+  <text x="1158" y="104" text-anchor="end">FIG. 1</text>
+  <text x="1158" y="122" text-anchor="end">OPERATOR</text>
+  <text x="1158" y="160" text-anchor="end" fill="#55564F">STATUS</text>
+  <text x="1158" y="178" text-anchor="end" fill="#0F1012">SHIPPING</text>
+</g>
+<line x1="1050" y1="118" x2="908" y2="118" stroke="#8A8B84" stroke-dasharray="2 4"/>
+
+<!-- telemetry -->
+<line x1="16" y1="268" x2="1184" y2="268" stroke="#B9BAB2"/><text x="42" y="298" class="mono lbl" fill="#8A8B84">MINISERVE · LLM INFERENCE</text><text x="42" y="338" class="disp val" fill="#0F1012">566 tok/s</text><text x="42" y="362" class="mono sub" fill="#55564F">20× a Hugging Face baseline</text><text x="42" y="379" class="mono sub" fill="#55564F">on a 6 GB laptop GPU</text><line x1="308" y1="268" x2="308" y2="400" stroke="#B9BAB2"/><text x="334" y="298" class="mono lbl" fill="#8A8B84">AEGIS · CLINICAL MLOPS</text><text x="334" y="338" class="disp val" fill="#0F1012">0.90 F1</text><text x="334" y="362" class="mono sub" fill="#55564F">PubMedBERT drug-interaction</text><text x="334" y="379" class="mono sub" fill="#55564F">model, scale-to-zero on GKE</text><line x1="600" y1="268" x2="600" y2="400" stroke="#B9BAB2"/><text x="626" y="298" class="mono lbl" fill="#8A8B84">TRIAGEBENCH · AI AGENTS</text><text x="626" y="338" class="disp val" fill="#0F1012">CI triage</text><text x="626" y="362" class="mono sub" fill="#55564F">agent for failing Actions jobs</text><text x="626" y="379" class="mono sub" fill="#55564F">scored by its own eval harness</text><line x1="892" y1="268" x2="892" y2="400" stroke="#B9BAB2"/><text x="918" y="298" class="mono lbl" fill="#8A8B84">4SIGHT V2 · ASSISTIVE TECH</text><circle cx="924" cy="328" r="6" fill="#D7362A" class="pulse"/><circle cx="924" cy="328" r="5" fill="#D7362A"/><text x="940" y="338" class="disp val" fill="#0F1012">In build</text><text x="918" y="362" class="mono sub" fill="#55564F">smart glasses for blind and</text><text x="918" y="379" class="mono sub" fill="#55564F">low-vision users</text>
+
+<!-- title block -->
+<line x1="16" y1="400" x2="1184" y2="400" stroke="#B9BAB2"/>
+<text x="44" y="425" class="mono lbl" fill="#8A8B84">DWG AK-OS/GH-01 · SHEET 1 OF 1 · REV 2026.12</text>
+<text x="600" y="425" text-anchor="middle" class="mono lbl" fill="#0F1012">HIREAHRAZ.DEV</text>
+<text x="1158" y="425" text-anchor="end" class="mono lbl" fill="#8A8B84">SCALE 1:1 · UNITS TOK/S</text>
+</svg>
